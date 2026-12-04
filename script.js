@@ -1,7 +1,7 @@
-document.getElementById("contactForm")
+document.querySelector('form[name="contact"]')
 .addEventListener("submit", function(event) {
 
-    event.;
+   
 
     let name = document.getElementById("name").value;
 
