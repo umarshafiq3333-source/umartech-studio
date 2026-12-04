@@ -1,6 +1,5 @@
-document.querySelector('form[name="contact"]')
-.addEventListener("submit", function(event) {
 
+event.preventDefault();
    
 
     let name = document.getElementById("name").value;
@@ -8,7 +7,7 @@ document.querySelector('form[name="contact"]')
     document.getElementById("response").innerText =
     "Thank you " + name + "! Your message is ready.";
 
-    document.getElementById("contactForm").reset();
+    event.target.reset();
 
 });
 (function () {
@@ -28,7 +27,7 @@ if (contactForm) {
             this
         ).then(() => {
             alert('Message sent successfully!');
-            contactForm.reset();
+           document.querySelector('form[name="contact"]').reset();
         }).catch((error) => {
             alert('Message could not be sent. Please try again.');
             console.log(error);
