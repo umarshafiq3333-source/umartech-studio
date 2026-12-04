@@ -13,7 +13,7 @@ document.getElementById("contactForm")
 });
 (function () {
     emailjs.init({
-        publicKey: "YOUR_PUBLIC_KEY"
+        publicKey: "tO3P7MRSTHb40CqbL"
     });
 })();
 const contactForm = document.querySelector('form[name="contact"]');
