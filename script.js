@@ -24,7 +24,7 @@ if (contactForm) {
 
         emailjs.sendForm(
             'service_fxy7jh5',
-            'template_unv5nwf',
+            'template_wrr7yug',
             this
         ).then(() => {
             alert('Message sent successfully!');
